@@ -1,5 +1,35 @@
 # CHANGELOG
 
+## 2026-12-06 15:56
+
+### 修复
+- `MindMapping/后端编程/服务器相关/Linux 基础入门.xmind`：应用统一文字颜色，根节点和一级节点 `#000229`，二级及更深 330 个主题改为 `#2A6445`；主题 `centralTopic` / `mainTopic` / `subTopic` 同步，`project validate` 通过，缩略图保持 JPEG。
+
+## 2026-12-06 15:54
+
+### 修复
+- `Docker 命令速查.xmind`：只替换二级及更深节点的文字颜色，由 `#000229` 改为截图取样色 `#2A6445`；根节点和一级节点保持 `#000229`。共 250 个二级及更深主题，`project validate` 通过。
+- `Docker 简介.xmind`：同样只改二级及更深节点（95 个），根节点和一级节点保持 `#000229`；主题 `subTopic` 同步为 `#2A6445`，`project validate` 通过。
+- `Docker 简介.xmind` 的 PNG 缩略图被 XMind 重新写入，已再次转回 JPEG。
+
+## 2026-12-06 15:45
+
+### 修复
+- 参考 `MindMapping/后端编程/服务器相关/docker命令.xmind` 的节点文字颜色，把 `Docker 命令速查.xmind`（257 个主题）和 `Docker 简介.xmind`（103 个主题）的所有层级文字统一为深色 `#000229`，根节点、一级节点不再使用白字；主题 `centralTopic` / `mainTopic` / `subTopic` 同步。两个文件 `project validate` 通过。
+- 15:38 按「深绿底白字、浅绿底深色字」的配色方案作废。
+
+## 2026-12-06 15:38
+
+### 修复
+- `MindMapping/后端编程/服务器相关/Docker 命令速查.xmind`：修正子节点文字颜色——根节点和一级节点保持白字 `#FFFFFF`，二级及更深统一为深色字 `#141414`；同步更新 `centralTopic` / `mainTopic` / `subTopic` 主题默认值。共处理 257 个主题，`project validate` 通过。
+- `MindMapping/后端编程/服务器相关/Docker 简介.xmind`：同样修正 103 个主题的层级文字颜色，白字不再压在浅绿底上；同步主题默认值，`project validate` 通过。
+- `Docker 命令速查.xmind` 在 XMind 运行期间曾重新写入 PNG 缩略图，已再次转回 JPEG 并同步 `manifest.json`。
+
+## 2026-12-06 15:33
+
+### 更新
+- 仓库内 255 个 `.xmind` 的内嵌缩略图由 `Thumbnails/thumbnail.png` 批量转为 `Thumbnails/thumbnail.jpg`（JPEG 质量 85），并同步更新各文件 `manifest.json` 的 `file-entries`；缩略图总大小 93.0 MB → 44.1 MB（-52.6%），文件总大小 101.4 MB → 52.5 MB（-48.2%）。255 个文件的 zip CRC 与 manifest 校验全部通过，`Linux 基础入门`、`Docker 简介`、`Docker 命令速查` 等抽样 `project validate` 通过。
+
 ## 2026-12-06 15:13
 
 ### 更新
