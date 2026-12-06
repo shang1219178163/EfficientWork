@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026-12-06 16:08
+
+### 新增
+- `MindMapping/后端编程/服务器相关/Linux基础软件.xmind`：新增 Linux 基础软件思维导图，107 个主题，沿用 `xmind-mindmap` 固定风格，缩略图使用 JPEG。
+
+### 重构
+- 根目录的 iOS 脚本、代码片段、图标工具、Crash 符号化、Fastlane、Reveal、Xcode 主题等归档到 `iOS开发相关/`；Dart VSCode snippet 移动到 `flutter/VSCode/`。
+- `.gitignore` 增加 `iOS开发相关/build/` 例外，保留归档的 build 脚本，同时继续忽略其中的 `.DS_Store`。
+
+### 其他
+- `docker命令.xmind`：同步 XMind 自动保存的 `-a` 节点字体，并将缩略图转为 JPEG。
+
 ## 2026-12-06 15:56
 
 ### 修复
