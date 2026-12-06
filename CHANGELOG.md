@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-06 16:20
+
+### 重构
+- 根目录 `flutter/` 与 `android studio/` 下的文档、脚本、VSCode snippet 和 Android Studio LiveTemplate 配置整体归档到 `flutter开发相关/`，共 74 个文件。
+
 ## 2026-12-06 16:08
 
 ### 新增
