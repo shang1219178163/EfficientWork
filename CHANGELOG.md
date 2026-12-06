@@ -1,5 +1,103 @@
 # CHANGELOG
 
+## 2026-12-06 15:13
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Linux 基础入门.xmind`：全部节点连接线统一为 `line-width: 2pt`，不再按层级变粗变细；每个节点的 `style.properties` 和主题 `centralTopic` / `mainTopic` / `subTopic` 均已同步。主题数 367，结构校验通过。
+
+## 2026-12-06 15:03
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Linux 基础入门.xmind`：把 `ls`、`cd`、`mkdir`、`rm`、`cat`、`more`、`head`、`tail`、`cp`、`mv`、`tar`、`vi/vim`、`find`、`grep`、`管道` 共 15 个命令的作用并入语法节点，作用在语法上方、中间不空行；语法与参数之间保持空行。主题数由 382 调整为 367，结构校验通过。
+
+## 2026-12-06 14:57
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Linux 基础入门.xmind`：同一命令的多个示例合并到一个 `示例：` 节点，第一个示例保留前缀，后续示例之间空一行；涉及 `mkdir`、`rm`、`tail`、`cp`、`mv`、`cd`、`find`、`tar` 等命令。主题数由 400 调整为 382，多行示例按最长一行重算宽度，结构校验通过。
+
+## 2026-12-06 14:53
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Linux 基础入门.xmind`：按命令节点新格式重整——`ls`、`mkdir`、`rm`、`cat`、`head`、`tail`、`cp`、`tar`、`grep` 等命令的语法与参数合并到同一个节点，语法行后空一行，每个参数独立一行；原来的独立参数节点删除，示例/别名/说明保持不变。主题数由 418 调整为 400，多行节点按最长行重算宽度，结构校验通过。
+
+## 2026-12-06 14:28
+
+### 新增
+- `MindMapping/后端编程/服务器相关/Linux 基础入门.xmind`：根据飞书《Day01. 项目环境-Linux》整理 418 个主题，覆盖 Linux 概述、常用命令、软件安装、项目部署四大板块；包含系统安装/SSH/目录结构、ls/cd/mkdir/rm、cat/more/head/tail、cp/mv、tar、vi/vim、find/grep/管道、yum/uv/MySQL/Nginx 安装、前后端部署与 systemd 服务配置。47 条内容备注转为子节点，根节点来源备注保留；原文图片未嵌入，结构校验通过。
+
+## 2026-12-06 13:58
+
+### 新增
+- `MindMapping/后端编程/服务器相关/Docker 命令速查.xmind`：根据飞书《Day02. 项目环境-Docker》整理，按「环境准备 → 镜像 → 容器 → 数据卷 → 网络 → Docker Compose」分类；覆盖文中全部命令、`docker run` 参数、Dockerfile 指令、数据卷挂载、网络互联和 Compose 常用操作；套用 `xmind-mindmap` 固定风格。
+
+## 2026-12-06 14:00
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Docker 命令速查.xmind`：把 110 条备注全部转为子节点（根节点的来源备注保留），主题数由 145 增至 254；重新实测单行宽度，结构校验通过。
+
+## 2026-12-06 11:51
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Docker 简介.xmind`：全部 136 个子节点去掉边框（`border-line-width: 0pt`、`border-line-pattern: none`），字体改为黑体简（`Heiti SC`）；主题 `mainTopic` / `subTopic` 同步默认值；按黑体简重新实测并重算 59 个单行节点的 `customWidth`（最宽 563.6pt），避免换行。
+
+
+## 2026-12-06 11:49
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Docker 简介.xmind`：根节点（开始节点）背景由 `#3949AB` 改为与一级节点相同的 `#00BC7B`；同步修改根节点 `style` 和主题 `centralTopic` 的 `svg:fill`，`fill-pattern` 设为 `solid`。
+
+
+## 2026-12-06 11:48
+
+### 修复
+- `MindMapping/后端编程/服务器相关/Docker 简介.xmind`：第 3 层及更深节点缺少 `style`，而主题 `subTopic` 未定义填充色，导致背景空白；为所有缺失节点补充分支色填充（一级 `#00BC7B`、二级 `#00bc7b32`、三级及更深 `#00bc7b1f`），并在主题里补上 `mainTopic` / `subTopic` 默认填充。当前 0 个无填充节点。
+
+
+## 2026-12-06 11:46
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Docker 简介.xmind`：按 XMind 内置字体（NeverMind Hand）实测文本宽度 + 默认主题边距（中心 48pt / 主主题 24pt / 子主题 8pt）重算 59 个单行节点的 `customWidth`，去掉多余空白；最大宽度 547.4pt，结构校验通过。
+
+
+## 2026-12-06 11:40
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Docker 简介.xmind`：把 59 个原本 1–2 行显示的节点设置 `customWidth` 拉宽到单行完整显示（最宽 811.7px）；7 个需要 3 行以上的长句保持自动换行，避免超宽节点。
+
+
+## 2026-12-06 11:34
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Docker 简介.xmind`：把全部 53 处节点备注转换为子节点（多行备注按行拆分，含上下箭头的图示块整体保留），转换后清空备注；主题数 68 → 137，保留内嵌命令流图与缩略图，结构校验通过。
+
+
+## 2026-12-06 11:31
+
+### 新增
+- `MindMapping/后端编程/服务器相关/Docker 简介.xmind`：由同名 Markdown 转成思维导图（68 个主题），覆盖核心概念、与虚拟机区别、典型工作流程、各部分执行关系（链条/六组关系/时间顺序/关键原则）、常用命令、主要优势、适用场景、命令与状态流转，并在「Docker 常用命令与状态流转」节点内嵌 `images/docker-commands.png`。
+
+
+## 2026-12-06 11:25
+
+### 更新
+- `MindMapping/后端编程/服务器相关/images/docker-commands.png`：替换为更新版 Docker 命令流图（1153×523），文档内图片引用路径不变。
+
+
+## 2026-12-06 11:20
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Docker 简介.md`：文末新增「Docker 常用命令与状态流转」章节，插入命令流图（新增 `MindMapping/后端编程/服务器相关/images/docker-commands.png`），并用列表说明 build / push / pull / save / load / images / rmi / run / stop / start / logs / exec / ps / rm 的作用对象与状态变化。
+
+## 2026-12-06 11:16
+
+### 更新
+- `MindMapping/后端编程/服务器相关/Docker 简介.md`：新增「Docker 各部分执行关系总结」章节——核心执行链条图、Dockerfile/镜像/仓库/容器/卷/网络的六组执行关系、时间维度执行顺序表、一句话概括与四条关键执行原则；插入在「典型工作流程」与「常用命令速览」之间。
+
+## 2026-12-01 14:51
+
+### 更新
+- `SQL/SQLAlchemy ORM与数据库表结构互转.md`：格式校正——各级标题去掉多余加粗；代码块补语言标注（`python` / `sql` / `bash` / `text`）；还原因换行丢失被拼成一行的 6 处代码（ORM 模型定义、`create_engine` + `create_all`、automap 反射、`Table` 反射、`sqlacodegen` 生成模型、Alembic 迁移前模型示例）；删除 automap 代码块首部混入的 IDE 搜索残留文字（「在文件中查找 1 个结果…on line 2」）；两处被压平的流程图（整体映射、Alembic 迁移流程）还原为 `text` 块箭头图；「项目中如何选择」改为列表；口诀中的 HTML 实体 `&#x20;` 还原为正常加粗；表格统一分隔行与对齐。
+
 ## 2026-12-01 11:59
 
 ### 更新
