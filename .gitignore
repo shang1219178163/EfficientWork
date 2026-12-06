@@ -40,3 +40,8 @@ ipa_firim/
 */Pods
 !Podfile
 !Podfile.lock
+
+# 归档的 iOS 构建脚本需要跟随 git
+!iOS开发相关/build/
+!iOS开发相关/build/**
+iOS开发相关/build/**/.DS_Store
