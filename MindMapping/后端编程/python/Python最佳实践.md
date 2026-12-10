@@ -8,6 +8,14 @@ model = Contact.model_validate(data.model_dump())
 ```
 
 #### 2. 修改ORM模型 Contact，只更新请求体 ContactUpdate 中传了的字段
+```python
+ async def update_contact(session: AsyncSession, data: ContactUpdate) -> None:
+    """修改联系人"""
+    values = data.model_dump(exclude={"id"})
+    await session.execute(update(Contact).where(Contact.id == data.id).values(**values))
+    # await session.execute(update(Contact).where(Contact.id == request.id).values(request.__dict__))
+    await session.commit()
+```
 
 ```python
     await session.execute(update(Contact).where(Contact.id == request.id).values(request.__dict__))
