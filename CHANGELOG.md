@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## 2026-12-10 21:11
+
+### 新增
+- `AI相关/AI知识/LangChain总结.xmind`：LangChain 智能体开发总结导图，155 个主题，覆盖 Agent 与 ToolCalling 原理、LangChain 平台构成、模型、Agent 调用、工具、MCP、记忆、拓展知识等模块。
+- `MindMapping/后端编程/python/其他/商业级 Agent 项目技术架构.xmind`：商业级 Agent 项目技术架构导图，74 个主题。
+- `MindMapping/后端编程/SQL/SQL属性修改示例.md`：新增 SQL 属性修改示例文档。
+- `MindMapping/后端编程/sqlalchemy为什么 `.all()` 返回 list，类型注解却是 `Sequence`.md`：记录 sqlalchemy 查询结果类型注解说明。
+
+### 更新
+- `MindMapping/后端编程/python/Python最佳实践.md`：补充 ORM 局部更新的 `async` 示例。
+- `MindMapping/后端编程/SQL/SQL语句.xmind`、`服务器相关/Docker 简介.xmind`、`服务器相关/Linux 基础入门.xmind`：同步 XMind 自动保存的内容。
+
+### 其他
+- `.gitignore` 新增忽略 `.env`，避免数据库密码与大模型 API Key 入库。
+- 新增及更新的 4 个导图内嵌缩略图由 PNG 转 JPEG，总大小约 1.6 MB → 0.9 MB。
+
 ## 2026-12-06 16:20
 
 ### 重构
