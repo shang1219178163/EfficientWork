@@ -1,5 +1,18 @@
 # CHANGELOG
 
+## 2026-12-11 21:13
+
+### 新增
+- `AI相关/AI知识/LangChain/agent中间件.xmind`：160 个主题，按官方文档补充预置中间件（LLM 工具选择器、工具重试、工具模拟器、上下文编辑）。
+- `AI相关/AI知识/LangChain/agent之harness.xmind`：运行框架（harness）概念导图。
+- `AI相关/AI知识/LangChain/CHANGELOG.md`：LangChain 子目录变更记录。
+- `AI相关/AI知识/RAG.xmind`：174 个主题，覆盖检索增强生成（RAG）的概念与检索/增强/生成流程。
+- `AI相关/AI知识/模版文件.xmind`：思维导图模版文件。
+- `MindMapping/sqlalchemy为什么 `.all()` 返回 list，类型注解却是 `Sequence`.md`：问答记录，内容与 `后端编程/` 下同名文档一致（根目录为副本）。
+
+### 更新
+- `AI相关/AI知识/LangChain总结.xmind`：主题由 155 增至 190，补充运行框架（harness）、框架概览（LangChain / LangGraph / Deep Agents）、上下文超限处理、直接调用模型与 Agent 的对比等。
+
 ## 2026-12-10 21:11
 
 ### 新增
