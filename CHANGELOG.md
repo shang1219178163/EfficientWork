@@ -8,10 +8,12 @@
 - `AI相关/AI知识/LangChain/CHANGELOG.md`：LangChain 子目录变更记录。
 - `AI相关/AI知识/RAG.xmind`：174 个主题，覆盖检索增强生成（RAG）的概念与检索/增强/生成流程。
 - `AI相关/AI知识/模版文件.xmind`：思维导图模版文件。
-- `MindMapping/sqlalchemy为什么 `.all()` 返回 list，类型注解却是 `Sequence`.md`：问答记录，内容与 `后端编程/` 下同名文档一致（根目录为副本）。
 
 ### 更新
 - `AI相关/AI知识/LangChain总结.xmind`：主题由 155 增至 190，补充运行框架（harness）、框架概览（LangChain / LangGraph / Deep Agents）、上下文超限处理、直接调用模型与 Agent 的对比等。
+
+### 其他
+- 删除 `MindMapping/` 根目录下与 `后端编程/` 内容重复的 SQLAlchemy `.all()` 类型注解问答副本，保留 `后端编程/` 下的正式文档。
 
 ## 2026-12-10 21:11
 
